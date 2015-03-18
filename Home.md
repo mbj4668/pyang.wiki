@@ -60,4 +60,4 @@ pyang is compatible with the following IETF RFCs:
 
 ## Documentation ##
 
-See [Documentation](Documentation.md).
+See [Documentation](Documentation).

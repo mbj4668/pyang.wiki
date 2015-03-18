@@ -12,7 +12,7 @@ The **augment** statement can also have **when** as its substatement. The augmen
 
 # Augmenting the Turing Machine Data Model #
 
-Assume we want to extend the data model of the Turing Machine by adding a second tape. This is accomplished by four **augment** statements contained in the module [second-tape.yang](https://code.google.com/p/pyang/source/browse/trunk/doc/tutorial/examples/second-tape.yang). The augmented data model looks schematically as follows:
+Assume we want to extend the data model of the Turing Machine by adding a second tape. This is accomplished by four **augment** statements contained in the module [second-tape.yang](https://github.com/mbj4668/pyang/blob/master/doc/tutorial/examples/second-tape.yang). The augmented data model looks schematically as follows:
 ```
 $ pyang -f tree turing-machine.yang second-tape.yang
 module: turing-machine
@@ -78,7 +78,7 @@ augment "/tm:turing-machine" {
 
 The target node specified in the argument of the **augment** statement is `/tm:turing-machine`. This means that the nodes defined inside the **augment** statement will appear directly under the `turing-machine` container.
 
-Node that in the definitions of new data nodes, `head-position-2` and `tape-2`, we are reusing a derived type (`cell-index`) and a grouping (`tape-cells`) from the original module [turing-machine.yang](https://code.google.com/p/pyang/source/browse/trunk/doc/tutorial/examples/turing-machine.yang). This is made possible by importing the _turing-machine_ module in the _second-tape_ module.
+Node that in the definitions of new data nodes, `head-position-2` and `tape-2`, we are reusing a derived type (`cell-index`) and a grouping (`tape-cells`) from the original module [turing-machine.yang](https://github.com/mbj4668/pyang/blob/master/doc/tutorial/examples/turing-machine.yang). This is made possible by importing the _turing-machine_ module in the _second-tape_ module.
 
 In the case of the grouping, it is important to understand what's going on in terms of namespaces. YANG groupings behave as chameleons – data nodes defined in a grouping adopt the namespace of the module in which the grouping is used (via the **uses** statement). Hence, the `cell` list as a child of the `tape-2` container is in the namespace of the _second-tape_ module, and keeps it when it is inserted by the **augment** statement into the data hierarchy of the _turing-machine_ module. In the tree representation above, this is indicated by the `t2` prefix that is prepended to the `cell` node and its subnodes.
 

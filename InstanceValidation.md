@@ -2,7 +2,7 @@
 
 [RFC 6110](http://tools.ietf.org/html/rfc6110) defines a mapping from YANG to standard [DSDL](http://www.dsdl.org) schemas. Pyang's _dsdl_ plugin, together with several XSLT stylesheet that are also part of pyang distribution, fully implements the mapping procedure. The generated DSDL schemas can be used with generic off-the-shelf XML tools for both syntactic and semantic validation of XML instance documents.
 
-This page explains the use of a shell script, [yang2dsdl](https://code.google.com/p/pyang/source/browse/trunk/bin/yang2dsdl), which is also provided in pyang distribution as a simple front end to the validation procedure. Developers that need more control or better error diagnostics should read DsdlDetails.
+This page explains the use of a shell script, [yang2dsdl](https://code.google.com/p/pyang/source/browse/trunk/bin/yang2dsdl), which is also provided in pyang distribution as a simple front end to the validation procedure. Developers that need more control or better error diagnostics should read [DsdlDetails](DsdlDetails).
 
 # DSDL Schemas #
 

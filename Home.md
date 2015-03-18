@@ -21,7 +21,7 @@
 
 **2011-02-16 - Version 1.1 released**
 
-  * A new UML plugin has been added. It is used to generate UML diagrams for visualization of YANG data models.  See [UMLOutput](UMLOutput.md) for an example.
+  * A new UML plugin has been added. It is used to generate UML diagrams for visualization of YANG data models.  See [UMLOutput](UMLOutput) for an example.
   * The DSDL plugin is updated to [RFC 6110](http://www.rfc-editor.org/rfc/rfc6110.txt)
   * ... and various bug fixes.
 
@@ -48,9 +48,9 @@ pyang is compatible with the following IETF RFCs:
 
   * Validate YANG modules.
   * Convert YANG modules to YIN, and YIN to YANG.
-  * Translates YANG data models to DSDL schemas, which can be used to and validate instance documents (NETCONF PDUs and data store content). See InstanceValidation.
+  * Translates YANG data models to DSDL schemas, which can be used to and validate instance documents (NETCONF PDUs and data store content). See [InstanceValidation](InstanceValidation).
   * Translates YANG data models to XSD.
-  * Generate UML diagrams from YANG models. See [UMLOutput](UMLOutput.md) for an example.
+  * Generate UML diagrams from YANG models. See [UMLOutput](UMLOutput) for an example.
   * Generate compact tree representation of YANG models for quick visualization. See [TreeOutput](TreeOutput) for an example.
   * Plugin framework for simple development of other outputs, such as code generation.
 

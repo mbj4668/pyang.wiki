@@ -10,7 +10,7 @@ Two pyang plugins, `jsonxsl` and `jtox`, implement both directions of the mappin
 
 # Translating XML into JSON #
 
-The `jsonxsl` plugin takes a YANG data model (see [Tutorial#YANG\_Data\_Model](Tutorial#YANG_Data_Model.md)) and generates an XSLT1 stylesheet from it. This stylesheet then can be used for translating any _valid_ XML instance of the data model into JSON.
+The `jsonxsl` plugin takes a YANG data model (see [Tutorial#YANG\_Data\_Model](Tutorial#YANG_Data_Model)) and generates an XSLT1 stylesheet from it. This stylesheet then can be used for translating any _valid_ XML instance of the data model into JSON.
 
 For our example YANG module, [turing-machine.yang](https://code.google.com/p/pyang/source/browse/trunk/doc/tutorial/examples/turing-machine.yang), the XSLT stylesheet is generated with this command:
 ```

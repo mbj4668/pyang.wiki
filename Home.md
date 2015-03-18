@@ -48,10 +48,10 @@ pyang is compatible with the following IETF RFCs:
 
   * Validate YANG modules.
   * Convert YANG modules to YIN, and YIN to YANG.
-  * Translates YANG data models to DSDL schemas, which can be used to and validate instance documents (NETCONF PDUs and data store content). See [DSDL Mapping Tutorial](http://www.yang-central.org/twiki/bin/view/Main/DSDLMappingTutorial) for an example.
+  * Translates YANG data models to DSDL schemas, which can be used to and validate instance documents (NETCONF PDUs and data store content). See InstanceValidation.
   * Translates YANG data models to XSD.
   * Generate UML diagrams from YANG models. See [UMLOutput](UMLOutput.md) for an example.
-  * Generate compact tree representation of YANG models for quick visualization. See [TreeOutput](TreeOutput.md) for an example.
+  * Generate compact tree representation of YANG models for quick visualization. See [TreeOutput](TreeOutput) for an example.
   * Plugin framework for simple development of other outputs, such as code generation.
 
 

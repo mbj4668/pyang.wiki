@@ -39,20 +39,28 @@ pyang is a YANG validator, transformator and code generator, written in python. 
 
 pyang is compatible with the following IETF RFCs:
 
-  * [RFC 6020](http://www.rfc-editor.org/rfc/rfc6020.txt)
-  * [RFC 6087](http://www.rfc-editor.org/rfc/rfc6087.txt)
-  * [RFC 6110](http://www.rfc-editor.org/rfc/rfc6110.txt)
-  * [RFC 6643](http://www.rfc-editor.org/rfc/rfc6110.txt)
+  * [RFC 6020](http://tools.ietf.org/html/rfc6020)
+  * [RFC 6087](http://tools.ietf.org/html/rfc6087)
+  * [RFC 6110](http://tools.ietf.org/html/rfc6110)
+  * [RFC 6643](http://tools.ietf.org/html/rfc6110)
 
 ## Features ##
 
   * Validate YANG modules.
   * Convert YANG modules to YIN, and YIN to YANG.
-  * Translates YANG data models to DSDL schemas, which can be used to and validate instance documents (NETCONF PDUs and data store content). See [InstanceValidation](InstanceValidation).
-  * Translates YANG data models to XSD.
-  * Generate UML diagrams from YANG models. See [UMLOutput](UMLOutput) for an example.
-  * Generate compact tree representation of YANG models for quick visualization. See [TreeOutput](TreeOutput) for an example.
-  * Plugin framework for simple development of other outputs, such as code generation.
+  * Translate YANG data models to DSDL schemas, which can be used for
+    validating various XML instance documents. See
+    [InstanceValidation](InstanceValidation).
+  * Translate YANG data models to XSD.
+  * Generate UML diagrams from YANG models. See [UMLOutput](UMLOutput)
+    for an example.
+  * Generate compact tree representation of YANG models for quick
+  visualization. See [TreeOutput](TreeOutput) for an example.
+  * Generate a skeleton XML instance document from the data model.
+  * Schema-aware translation of instance documents encoded in XML to
+    JSON and vice-versa. See [XmlJson](XmlJson).
+  * Plugin framework for simple development of other outputs, such as
+    code generation.
 
 
 ---

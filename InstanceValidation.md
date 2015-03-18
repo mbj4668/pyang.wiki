@@ -2,11 +2,11 @@
 
 [RFC 6110](http://tools.ietf.org/html/rfc6110) defines a mapping from YANG to standard [DSDL](http://www.dsdl.org) schemas. Pyang's _dsdl_ plugin, together with several XSLT stylesheet that are also part of pyang distribution, fully implements the mapping procedure. The generated DSDL schemas can be used with generic off-the-shelf XML tools for both syntactic and semantic validation of XML instance documents.
 
-This page explains the use of a shell script, [yang2dsdl](https://code.google.com/p/pyang/source/browse/trunk/bin/yang2dsdl), which is also provided in pyang distribution as a simple front end to the validation procedure. Developers that need more control or better error diagnostics should read [DsdlDetails](DsdlDetails).
+This page explains the use of a shell script, [yang2dsdl](https://github.com/mbj4668/pyang/blob/master/bin/yang2dsdl), which is also provided in pyang distribution as a simple front end to the validation procedure. Developers that need more control or better error diagnostics should read [DsdlDetails](DsdlDetails).
 
 # DSDL Schemas #
 
-Let's apply the **yang2dsdl** script to our data model, [turing-machine.yang](https://code.google.com/p/pyang/source/browse/trunk/doc/tutorial/examples/turing-machine.yang), and generate a coordinated set of DSDL schemas:
+Let's apply the **yang2dsdl** script to our data model, [turing-machine.yang](https://github.com/mbj4668/pyang/blob/master/doc/tutorial/examples/turing-machine.yang), and generate a coordinated set of DSDL schemas:
 
 ```
 $ yang2dsdl -t config turing-machine.yang
@@ -63,7 +63,7 @@ trang -I rng -O rnc turing-machine-config.rng turing-machine-config.rnc
 
 There are several ways for telling nXML mode how to locate the right schema for an XML document being edited. The easiest option is to rely on file names. In our case it means that the name of the XML file should be `turing-machine-config.xml`.
 
-Now that everything is in place, we can write our first configuration for the Turing Machine, [turing-machine-config.xml](https://code.google.com/p/pyang/source/browse/trunk/doc/tutorial/examples/turing-machine-config.xml):
+Now that everything is in place, we can write our first configuration for the Turing Machine, [turing-machine-config.xml](https://github.com/mbj4668/pyang/blob/master/doc/tutorial/examples/turing-machine-config.xml):
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -209,7 +209,7 @@ turing-machine-config.xml validates.
     Violated uniqueness for "tm:input/tm:state tm:input/tm:symbol"
 ```
 
-Right, the YANG module states in [line 113](https://code.google.com/p/pyang/source/browse/trunk/doc/tutorial/examples/turing-machine.yang#113) that the input parameters `state` and `symbol` must be unique among the entries of the `delta` list:
+Right, the YANG module states in [line 113](https://github.com/mbj4668/pyang/blob/master/doc/tutorial/examples/turing-machine.yang#113) that the input parameters `state` and `symbol` must be unique among the entries of the `delta` list:
 
 ```
 unique "input/state input/symbol";

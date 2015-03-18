@@ -12,7 +12,7 @@ Two pyang plugins, `jsonxsl` and `jtox`, implement both directions of the mappin
 
 The `jsonxsl` plugin takes a YANG data model (see [YANG Data Model](Tutorial#yang-data-model)) and generates an XSLT1 stylesheet from it. This stylesheet then can be used for translating any _valid_ XML instance of the data model into JSON.
 
-For our example YANG module, [turing-machine.yang](https://code.google.com/p/pyang/source/browse/trunk/doc/tutorial/examples/turing-machine.yang), the XSLT stylesheet is generated with this command:
+For our example YANG module, [turing-machine.yang](https://github.com/mbj4668/pyang/blob/master/doc/tutorial/examples/turing-machine.yang), the XSLT stylesheet is generated with this command:
 ```
 $ pyang -f jsonxsl -o tm-json.xsl turing-machine.yang
 ```
@@ -115,7 +115,7 @@ $ xsltproc -o stripped.json --stringparam compact 1 tm-json.xsl turing-machine-c
 
 The translation in the opposite direction is complicated by the fact that there is no such thing as XSLT for JSON. Therefore, one option would be to take both the data model and a JSON instance and return an XML instance.
 
-The `jtox` plugin opted for a different approach: it takes only the data model and produces a JSON-encoded driver file that contains all the information necessary for the JSON-to-XML translation. A relatively simple Python script, [json2xml](https://code.google.com/p/pyang/source/browse/trunk/bin/json2xml) than uses this driver file for translating any valid JSON instance to XML.
+The `jtox` plugin opted for a different approach: it takes only the data model and produces a JSON-encoded driver file that contains all the information necessary for the JSON-to-XML translation. A relatively simple Python script, [json2xml](https://github.com/mbj4668/pyang/blob/master/bin/json2xml) than uses this driver file for translating any valid JSON instance to XML.
 
 For example, this command produces the driver file for our Turing Machine model:
 ```

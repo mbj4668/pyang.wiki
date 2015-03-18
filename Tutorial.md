@@ -55,7 +55,7 @@ Speaking about Emacs, the amazing [nXML mode](http://www.thaiopensource.com/nxml
 
 # Example Data Model #
 
-We will demonstrate pyang functions on a data model of the [Turing Machine](http://en.wikipedia.org/wiki/Turing_machine), defined in the YANG module [turing-machine.yang](https://code.google.com/p/pyang/source/browse/trunk/doc/tutorial/examples/turing-machine.yang). It is relatively simple but comprehensive in that it covers all document/message types supported in YANG – configuration and state data, RPCs and notifications.
+We will demonstrate pyang functions on a data model of the [Turing Machine](http://en.wikipedia.org/wiki/Turing_machine), defined in the YANG module [turing-machine.yang](https://github.com/mbj4668/pyang/blob/master/doc/tutorial/examples/turing-machine.yang). It is relatively simple but comprehensive in that it covers all document/message types supported in YANG – configuration and state data, RPCs and notifications.
 
 The reader should imagine there is a Turing Machine device that runs a NETCONF server, so that we can use a NETCONF client to configure the machine and communicate with it.
 
@@ -106,7 +106,7 @@ The data model also defines two RPC methods:
 
 Finally, there is an event notification, **halted**, which is triggered when the Turing Machine halts. This happens whenever no transition rule is defined for the current state and tape symbol. The notification reports the clock time when the machine halted and the current state.
 
-Further information about the data model can be found in description texts of the [module](https://code.google.com/p/pyang/source/browse/trunk/doc/tutorial/examples/turing-machine.yang).
+Further information about the data model can be found in description texts of the [module](https://github.com/mbj4668/pyang/blob/master/doc/tutorial/examples/turing-machine.yang).
 
 # What's Next? #
 

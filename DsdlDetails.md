@@ -2,7 +2,7 @@
 
 This page gives technical details about the mapping of YANG modules to DSDL schemas and instance validation. It is a recommended reading for developers who intend to perform validation in their code. A good knowledge of the concepts of XML schema languages, in particular RELAX NG and Schematron, is assumed.
 
-The [yang2dsdl](https://code.google.com/p/pyang/source/browse/trunk/bin/yang2dsdl) script that is a part of pyang distribution is an example of how the complete validation workflow can be integrated into a single application. Note, however, that the script was designed to be simple and doesn't use all the information provided by the low-level tools.
+The [yang2dsdl](https://github.com/mbj4668/pyang/blob/master/bin/yang2dsdl) script that is a part of pyang distribution is an example of how the complete validation workflow can be integrated into a single application. Note, however, that the script was designed to be simple and doesn't use all the information provided by the low-level tools.
 
 # Mapping YANG to DSDL Schemas #
 
@@ -26,9 +26,9 @@ The output XML is unformatted, so a pretty-printer, such as “`xmllint --format
 
 From the hybrid schema, standard-compliant DSDL Schemas can be generated. In pyang, this second step is implemented via XSLT1, using the following stylesheets (found in the `xslt` subdirectory):
 
-  * [gen-relaxng.xsl](https://code.google.com/p/pyang/source/browse/trunk/xslt/gen-relaxng.xsl) – generates the RELAX NG schema,
-  * [gen-dsrl.xsl](https://code.google.com/p/pyang/source/browse/trunk/xslt/gen-dsrl.xsl) – generates the DSRL schema,
-  * [gen-schematron.xsl](https://code.google.com/p/pyang/source/browse/trunk/xslt/gen-schematron.xsl) – generates the Schematron schema.
+  * [gen-relaxng.xsl](https://github.com/mbj4668/pyang/blob/master/xslt/gen-relaxng.xsl) – generates the RELAX NG schema,
+  * [gen-dsrl.xsl](https://github.com/mbj4668/pyang/blob/master/xslt/gen-dsrl.xsl) – generates the DSRL schema,
+  * [gen-schematron.xsl](https://github.com/mbj4668/pyang/blob/master/xslt/gen-schematron.xsl) – generates the Schematron schema.
 
 The stylesheet generating RELAX NG actually has to be applied twice. The following example uses the ubiquitous **xsltproc** tool, but other XSLT processors should work, too:
 ```
@@ -77,7 +77,7 @@ Before validating semantic constraints with Schematron, it is necessary to add d
 
 DSRL schema language has been added to the DSDL suite relatively recently, the standard was published in 2008. It is the only DSDL schema language that is allowed to change the XML information set of the validated document. One of the roles of DSRL is to define default contents for missing or empty elements, and this is exactly what we need.
 
-As of yet, no generic implementation of DSRL is available, but pyang includes a XSLT stylesheet, [dsrl2xslt.xsl](https://code.google.com/p/pyang/source/browse/trunk/xslt/dsrl2xslt.xsl), which is a partial implementation – it converts the DSRL schema generated from a hybrid schema into another XSLT stylesheet, `add-defaults.xsl`, that performs the defauls-adding function.
+As of yet, no generic implementation of DSRL is available, but pyang includes a XSLT stylesheet, [dsrl2xslt.xsl](https://github.com/mbj4668/pyang/blob/master/xslt/dsrl2xslt.xsl), which is a partial implementation – it converts the DSRL schema generated from a hybrid schema into another XSLT stylesheet, `add-defaults.xsl`, that performs the defauls-adding function.
 ```
 $ xsltproc -o add-defaults.xsl $PYANG_XSLT_DIR/dsrl2xslt.xsl turing-machine-config.dsrl
 ```
@@ -144,7 +144,7 @@ Let's assume the instance configuration again has the same problem as in Instanc
 
 The `test` attribute shows the rule, and `location` contains an XPath context (albeit in a little complicated form) in which the rule was checked.
 
-For the command-line interface of the **yang2dsdl** script we need a simple text output, so the following simplified report is extracted from the SVRL file using the XSLT stylesheet [svrl2text.xsl](https://code.google.com/p/pyang/source/browse/trunk/xslt/svrl2text.xsl):
+For the command-line interface of the **yang2dsdl** script we need a simple text output, so the following simplified report is extracted from the SVRL file using the XSLT stylesheet [svrl2text.xsl](https://github.com/mbj4668/pyang/blob/master/xslt/svrl2text.xsl):
 ```
 $ xsltproc $PYANG_XSLT_DIR/svrl2text.xsl check-semantics.svrl
 --- Validity error at "/nc:config/tm:turing-machine/tm:transition-function/tm:delta":

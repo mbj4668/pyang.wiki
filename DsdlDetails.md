@@ -59,7 +59,7 @@ The procedure for validating instance XML documents or NETCONF messages against 
 
 ![https://pyang.googlecode.com/svn/trunk/doc/tutorial/validation.png](https://raw.githubusercontent.com/mbj4668/pyang/master/doc/tutorial/validation.png)
 
-To demonstrate the individual steps, we will validate the configuration document from [Creating an XML Instance](InstanceValidation#Creating_an_XML_Instance).
+To demonstrate the individual steps, we will validate the configuration document from [Creating an XML Instance](InstanceValidation#creating-an-xml-instance).
 
 ## RELAX NG ##
 

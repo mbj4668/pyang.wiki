@@ -209,7 +209,7 @@ turing-machine-config.xml validates.
     Violated uniqueness for "tm:input/tm:state tm:input/tm:symbol"
 ```
 
-Right, the YANG module states in [line 113](https://github.com/mbj4668/pyang/blob/master/doc/tutorial/examples/turing-machine.yang#113) that the input parameters `state` and `symbol` must be unique among the entries of the `delta` list:
+Right, the YANG module states in [line 113](https://github.com/mbj4668/pyang/blob/master/doc/tutorial/examples/turing-machine.yang#L113) that the input parameters `state` and `symbol` must be unique among the entries of the `delta` list:
 
 ```
 unique "input/state input/symbol";

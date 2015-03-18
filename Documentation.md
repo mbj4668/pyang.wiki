@@ -13,7 +13,7 @@ Standards
 Tutorials
 =========
 
-* [Tutorial](Tutorial.md) explains the basic concepts of YANG and various functions of pyang on an example data model of the Turing Machine.
+* [Tutorial](Tutorial) explains the basic concepts of YANG and various functions of pyang on an example data model of the Turing Machine.
 * [Network Configuration Management with NETCONF and YANG](http://www.ietf.org/edu/technical-tutorials.html#netconfandyang) – Jürgen Schönwälder's tutorial presented at IETF 84
 
 Manual pages for pyang tools

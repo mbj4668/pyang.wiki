@@ -111,15 +111,6 @@ Further information about the data model can be found in description texts of th
 # What's Next? #
 
 The following tutorial pages describe how a data model can used, together with pyang, for accomplishing various tasks. The pages are independent and can be read in any order:
-  * InstanceValidation – validation of XML instances,
-  * [Augment](Augment.md) – augmenting the data model,
-  * XmlJson – schema-aware conversion of XML data to JSON and back.
-
-
-
-<a href='Hidden comment: 
-Local Variables:
-mode: fundamental
-mode: visual-line
-End:
-'></a>
+  * [InstanceValidation](InstanceValidation) – validation of XML instances,
+  * [Augment](Augment) – augmenting the data model,
+  * [XmlJson](XmlJson) – schema-aware conversion of XML data to JSON and back.

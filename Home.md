@@ -42,7 +42,7 @@ pyang is compatible with the following IETF RFCs:
   * [RFC 6020](http://tools.ietf.org/html/rfc6020)
   * [RFC 6087](http://tools.ietf.org/html/rfc6087)
   * [RFC 6110](http://tools.ietf.org/html/rfc6110)
-  * [RFC 6643](http://tools.ietf.org/html/rfc6110)
+  * [RFC 6643](http://tools.ietf.org/html/rfc6643)
 
 ## Features ##
 

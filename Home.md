@@ -31,7 +31,7 @@
 
 ## Overview ##
 
-YANG ([RFC 6020](http://tools.ietf.org/html/rfc6020)) is a data modeling language for NETCONF ([RFC 4741](http://tools.ietf.org/html/rfc4741)), developed by the IETF [NETMOD](http://www.ietf.org/html.charters/netmod-charter.html) WG.
+YANG ([RFC 6020](http://tools.ietf.org/html/rfc6020)) is a data modeling language for NETCONF ([RFC 6241](http://tools.ietf.org/html/rfc6241)), developed by the IETF [NETMOD](http://www.ietf.org/html.charters/netmod-charter.html) WG.
 
 pyang is a YANG validator, transformator and code generator, written in python. It can be used to validate YANG modules for correctness, to transform YANG modules into other formats, and to generate code from the modules.
 

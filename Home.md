@@ -22,7 +22,7 @@
 **2011-02-16 - Version 1.1 released**
 
   * A new UML plugin has been added. It is used to generate UML diagrams for visualization of YANG data models.  See [UMLOutput](UMLOutput) for an example.
-  * The DSDL plugin is updated to [RFC 6110](http://www.rfc-editor.org/rfc/rfc6110.txt)
+  * The DSDL plugin is updated to [RFC 6110](http://tools.ietf.org/html/rfc6110)
   * ... and various bug fixes.
 
 
@@ -31,7 +31,7 @@
 
 ## Overview ##
 
-YANG ([RFC 6020](http://www.rfc-editor.org/rfc/rfc6020.txt)) is a data modeling language for NETCONF ([RFC 4741](http://www.rfc-editor.org/rfc/rfc4741.txt)), developed by the IETF [NETMOD](http://www.ietf.org/html.charters/netmod-charter.html) WG.
+YANG ([RFC 6020](http://tools.ietf.org/html/rfc6020)) is a data modeling language for NETCONF ([RFC 4741](http://tools.ietf.org/html/rfc4741)), developed by the IETF [NETMOD](http://www.ietf.org/html.charters/netmod-charter.html) WG.
 
 pyang is a YANG validator, transformator and code generator, written in python. It can be used to validate YANG modules for correctness, to transform YANG modules into other formats, and to generate code from the modules.
 

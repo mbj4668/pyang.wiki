@@ -57,7 +57,7 @@ $ xsltproc -o turing-machine-config.sch --stringparam target config \
 
 The procedure for validating instance XML documents or NETCONF messages against DSDL schemas is outlined in this picture:
 
-![https://pyang.googlecode.com/svn/trunk/doc/tutorial/validation.png](https://pyang.googlecode.com/svn/trunk/doc/tutorial/validation.png)
+![https://pyang.googlecode.com/svn/trunk/doc/tutorial/validation.png](https://raw.githubusercontent.com/mbj4668/pyang/master/doc/tutorial/validation.png)
 
 To demonstrate the individual steps, we will validate the configuration document from [InstanceValidation#Creating\_an\_XML\_Instance](InstanceValidation#Creating_an_XML_Instance.md).
 

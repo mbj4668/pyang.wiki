@@ -26,7 +26,7 @@ you get the tagged values for the container, list, if you select an attribute yo
 
 ## PlantUML output ##
 
-The uml plugin to pyang generates a file that can be read by [plantuml](http://plantuml.sourceforge.net/).
+The uml plugin to pyang generates a file that can be read by [plantuml](http://plantuml.sourceforge.net/) r7997 (http://sourceforge.net/projects/plantuml/files/plantuml.7997.jar/download).
 
 The following example converts the [ietf-netconf-monitoring](http://tools.ietf.org/html/rfc6022) module into a UML diagram:
 

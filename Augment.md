@@ -182,7 +182,7 @@ If both strings are identical, the Turing machine will halt in the state `1`, ot
 
 **Exercise:** Write a configuration for the original single-tape Turing Machine that performs the same task.
 
-It is easy to modify the procedure described in InstanceValidation, and validate the above configuration:
+It is easy to modify the procedure described in [InstanceValidation](InstanceValidation), and validate the above configuration:
 ```
 $ yang2dsdl -j -t config -v tm-2-tapes-config.xml turing-machine.yang second-tape.yang 
 == Generating RELAX NG schema './turing-machine_second-tape-config.rng'

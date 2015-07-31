@@ -122,7 +122,7 @@ xsltproc -o check-defaults.svrl check-semantics.xsl tm-config-wd.xml
 
 The output file `check-defaults.svrl` introduces yet another XML format – Schematron Validation Report Language (SVRL). It describes the semantic validation results, in particular failed asserts or successful reports, together with context information for the corresponding Schematron rule.
 
-Let's assume the instance configuration again has the same problem as in InstanceValidation, namely that there are two `<delta>` entries with identical input parameters, `<state>` and `<symbol>`. The SVRL file then contains the following report.
+Let's assume the instance configuration again has the same problem as in [InstanceValidation](InstanceValidation), namely that there are two `<delta>` entries with identical input parameters, `<state>` and `<symbol>`. The SVRL file then contains the following report.
 
 ```
   <svrl:successful-report 

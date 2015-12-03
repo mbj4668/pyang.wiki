@@ -34,10 +34,9 @@ It is possible to install pyang tools to MS Windows using Cygwin.
   
   `warning: failed to load external entity "/usr/local/share/yang/xslt/basename.xsl"`
 
-8. Now, it should be possible to test functionality on example yang file
-  
-  `Go to directory with pyang repository downloaded from Git`  
+8. Now, it should be possible to test functionality on example yang file, e.g. in pyang repository cloned from GitHub:
+
   `cd doc/tutorial/examples`  
   `yang2xslt turing-machine.yang`
 
-  The tool should work wihout any errors.
+  The tool should work without any errors.

@@ -28,7 +28,7 @@ It is possible to install pyang tools to MS Windows using Cygwin.
 
 7. Unfortunately, there is an issue in pyang setup, which probably does not expect installation inside Cygwin. Some of pyang's files are installed inside python library directory instead of the correct path.
 
-  To workaroud this, you need to copy 'share' directory inside <CYGWIN_INSTALL>\lib\python2.7\site-packages\pyang-1.6-py2.7.egg\ into <CYGWIN_INSTALL>\usr\local\ .
+  To workaroud this, you need to copy `share` directory inside `<CYGWIN_INSTALL>\lib\python2.7\site-packages\pyang-1.6-py2.7.egg\` into `<CYGWIN_INSTALL>\usr\local\` .
   
   Otherwise, you will see error like this when trying to process yang file:
   

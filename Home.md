@@ -35,6 +35,17 @@ YANG ([RFC 6020](http://tools.ietf.org/html/rfc6020)) is a data modeling languag
 
 pyang is a YANG validator, transformator and code generator, written in python. It can be used to validate YANG modules for correctness, to transform YANG modules into other formats, and to generate code from the modules.
 
+## Installation ##
+
+As of version 6.0, pyang can be installed from
+[PyPI](https://pypi.python.org/pypi):
+
+```
+# pip install pyang
+```
+
+For instructions about installing pyang on MS Windows, see [this page](Pyang-installation-on-MS-Windows).
+
 ### Compatibility ###
 
 pyang is compatible with the following IETF RFCs:

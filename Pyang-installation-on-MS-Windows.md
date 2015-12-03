@@ -4,7 +4,7 @@ It is possible to install pyang tools to MS Windows using Cygwin.
 
 1. Download Cygwin from http://cygwin.com/install.html. Choose 32-bit or 64-bit installer depending on your Windows version.
 
-2. Install Cygwin. The installation path should not contain any spaces or another "special" characters. The following packages are needed for pyang to work, so choose them during installation process.
+2. Install Cygwin. The installation path should not contain any spaces or other special characters. The following packages are needed for pyang to work, so choose them during installation process.
   * `bash`
   * `git`
   * `python`
@@ -26,7 +26,7 @@ It is possible to install pyang tools to MS Windows using Cygwin.
 
 6. You can test the installation by running `yang2dsdl -h` command. You should see the help of yang2dsdl tool.
 
-7. Unfortunately, there is an issue in pyang setup, which probably does not expect installation inside Cygwin. Some of pyang's files are installed inside python library directory instead of the correct path.
+7. Unfortunately, there is an issue in pyang setup, which probably does not expect installation inside Cygwin, see [#184](https://github.com/mbj4668/pyang/issues/184). Some of pyang's files are installed inside python library directory instead of the correct path.
 
   To workaroud this, you need to copy `share` directory inside `<CYGWIN_INSTALL>\lib\python2.7\site-packages\pyang-1.6-py2.7.egg\` into `<CYGWIN_INSTALL>\usr\local\` .
   

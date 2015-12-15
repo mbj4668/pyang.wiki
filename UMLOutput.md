@@ -20,7 +20,7 @@ The tagged values tab will show YANG specifics like `config, status, mandatory` 
 you get the tagged values for the container, list, if you select an attribute you get it for the leaf/leaf-list.
 
 
-![https://pyang.googlecode.com/svn/trunk/doc/img/argo.png](https://pyang.googlecode.com/svn/trunk/doc/img/argo.png)
+![https://github.com/mbj4668/pyang/raw/master/doc/img/argo.png](https://github.com/mbj4668/pyang/raw/master/doc/img/argo.png)
 
 
 
@@ -50,7 +50,7 @@ Please note that the uml output has numerous options to tweak and simplify the l
 
 You can also pass several YANG files to the UML output format, but the files must be given in dependency order. (Multi-file does not work for module/sub-module dependancies)
 
-![https://pyang.googlecode.com/svn/trunk/doc/img/monitor1.png](https://pyang.googlecode.com/svn/trunk/doc/img/monitor1.png)
+![https://github.com/mbj4668/pyang/raw/master/doc/img/monitor1.png](https://github.com/mbj4668/pyang/raw/master/doc/img/monitor1.png)
 
 
 Another example with some parts suppressed:
@@ -58,14 +58,14 @@ Another example with some parts suppressed:
 $ pyang -f uml --uml-no=circles,stereotypes,annotation ietf-netconf-monitoring.yang -o ietf-netconf-monitoring.uml
 ```
 
-![https://pyang.googlecode.com/svn/trunk/doc/img/monitor2.png](https://pyang.googlecode.com/svn/trunk/doc/img/monitor2.png)
+![https://github.com/mbj4668/pyang/raw/master/doc/img/monitor2.png](https://github.com/mbj4668/pyang/raw/master/doc/img/monitor2.png)
 
 A multi-file example from the ongoing YANG modeling in [Metro Ethernet Forum](http://metroethernetforum.org/)
 
-![https://pyang.googlecode.com/svn/trunk/doc/img/mef-8021ag_mef-soam-fm.png](https://pyang.googlecode.com/svn/trunk/doc/img/mef-8021ag_mef-soam-fm.png)
+![https://github.com/mbj4668/pyang/raw/master/doc/img/mef-8021ag_mef-soam-fm.png](https://github.com/mbj4668/pyang/raw/master/doc/img/mef-8021ag_mef-soam-fm.png)
 
 A complex example based on the [Configuration Data Model for IPFIX and PSAMP](http://www.rfc-editor.org/internet-drafts/draft-ietf-ipfix-configuration-model-08.txt)
-![https://pyang.googlecode.com/svn/trunk/doc/img/ietf-ipfix-psamp.png](https://pyang.googlecode.com/svn/trunk/doc/img/ietf-ipfix-psamp.png)
+![https://github.com/mbj4668/pyang/raw/master/doc/img/ietf-ipfix-psamp.png](https://github.com/mbj4668/pyang/raw/master/doc/img/ietf-ipfix-psamp.png)
 
 
 

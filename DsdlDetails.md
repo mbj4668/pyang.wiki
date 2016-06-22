@@ -14,7 +14,7 @@ The [yang2dsdl](https://github.com/mbj4668/pyang/blob/master/bin/yang2dsdl) scri
 
 The hybrid schema is an XML document which captures all aspects of the data model. It uses the RELAX NG syntax for defining grammatical and datatype constraints. However, it is _not_ a RELAX NG schema because, depending on the data model, it may contain schemas for multiple targets (document types). RELAX NG elements are annotated with additional information about semantic constraints and default values. Annotations are attributes or elements from the XML namespace with URI `urn:ietf:params:xml:ns:netmod:dsdl-annotations:1`.
 
-In pyang, he hybrid schema is generated using the `dsdl` plugin, for example:
+In pyang, the hybrid schema is generated using the `dsdl` plugin, for example:
 
 ```
 pyang -f dsdl -o turing-machine.dsdl turing-machine.yang

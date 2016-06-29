@@ -17,9 +17,11 @@ Use this in the following way:
 3. Run the AppleScript, this will open a OmniGraffle doc and render the UML diagram
 
 ```
-$ pyang -f omni my-yang.yang -o my-yang.scpt
-$ osascript my-yang.scpt
+$ pyang -f omni ietf-interfaces.yang -o ietf-interfaces.scpt
+$ osascript ietf-interfaces.scpt
 ```
+![https://raw.githubusercontent.com/mbj4668/pyang/master/doc/img/ietf-interfaces.png]
+(https://raw.githubusercontent.com/mbj4668/pyang/master/doc/img/ietf-interfaces.png)
 
 ## PlantUML output ##
 

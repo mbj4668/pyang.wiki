@@ -3,26 +3,23 @@
 In some circumstances it is useful to be able to visualize YANG models as UML diagrams.
 Pyang supports two different ways of doing this:
   * Render png using [PlantUML](http://plantuml.sourceforge.net/): `pyang -f uml`
-  * Generate XMI (soon) which can be imported to [ArgoUML](http://argouml.tigris.org/) : `pyang -f xmi`
+  * Generate AppleScript that renders a OmniGraffle UML document
+    [OmniGraffle](https://www.omnigroup.com/omnigraffle/) : `pyang -f omni`
 
+## Editable UML Graph in OmniGraffle
+If you have OmniGraffle installed you can use this plugin to render a UML kind-of diagram in OmniGraffle.
+The good thing here is that you can modify the layout, remove parts of the diagram etc to make it more good looking.
 
-## XMI for ArgoUML ##
-I have given up on the I in XMI, the output only works for ArgoUML. Convince me that UML XMI is an interoperable standard.
+Use this in the following way:
+
+1. Start OmniGraffle
+2. Generate the AppleScript file from the YANG module
+3. Run the AppleScript, this will open a OmniGraffle doc and render the UML diagram
 
 ```
-pyang -f xmi ietf-netconf-acm.yang -o ietf-netconf-acm.xmi
+$ pyang -f omni my-yang.yang -o my-yang.scpt
+$ osascript my-yang.scpt
 ```
-
-Then you can start ArgoUML and chose XMI Import.
-The easiest way is then to drag all or selected classes into the diagram and ask ArgoUML to auto-layout (Arrange - layout). After that, make the diagram look as you want.
-
-The tagged values tab will show YANG specifics like `config, status, mandatory` etc. If you select a class
-you get the tagged values for the container, list, if you select an attribute you get it for the leaf/leaf-list.
-
-
-![https://github.com/mbj4668/pyang/raw/master/doc/img/argo.png](https://github.com/mbj4668/pyang/raw/master/doc/img/argo.png)
-
-
 
 ## PlantUML output ##
 

@@ -37,6 +37,6 @@ It is possible to install pyang tools to MS Windows using Cygwin.
 8. Now, it should be possible to test functionality on example yang file, e.g. in pyang repository cloned from GitHub:
 
   `cd doc/tutorial/examples`  
-  `yang2xslt turing-machine.yang`
+  `yang2dsdl turing-machine.yang`
 
   The tool should work without any errors.

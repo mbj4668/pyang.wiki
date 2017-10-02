@@ -2,6 +2,7 @@ Standards
 =========
 
 * [RFC 6020](http://tools.ietf.org/html/rfc6020): YANG - A Data Modeling Language for the Network Configuration Protocol (NETCONF)
+* [RFC 7950](https://tools.ietf.org/html/rfc7950): YANG 1.1 - A Data Modeling Language for the Network Configuration Protocol (NETCONF)
 * [RFC 6087](http://tools.ietf.org/html/rfc6087): Guidelines for Authors and Reviewers of YANG Data Model Documents
 * [RFC 6110](http://tools.ietf.org/html/rfc6110): Mapping YANG to Document Schema Definition Languages and Validating NETCONF Content
 * [RFC 6110](http://tools.ietf.org/html/rfc6110): Mapping YANG to Document Schema Definition Languages and Validating NETCONF Content

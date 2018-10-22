@@ -1,1 +1,1 @@
-See the Page sidebar for wiki pages.
+See the Pages sidebar for wiki pages.

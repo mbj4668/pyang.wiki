@@ -49,10 +49,28 @@ See [pyang(1)](http://www.yang-central.org/twiki/pub/Main/YangTools/pyang.1.html
 
 YANG modules can be edited in any text editor capable of saving plain text (without formatting information). Add-ons for popular editors are available with varying degrees of support for YANG syntax:
   * [yang.vim](http://www.yang-central.org/twiki/pub/Main/YangTools/yang.vim) – syntax file for Vim,
-  * [yang-mode.el](http://www.yang-central.org/twiki/pub/Main/YangTools/yang-mode.el) – Emacs mode for YANG, based on CC mode.
+  * [yang-mode.el](https://github.com/mbj4668/yang-mode) – Emacs mode for YANG, based on CC mode.
   * [yang-npp](https://github.com/vkosuri/lang-yang) - YANG modeling language syntax highlighting for Notepad++
 
 Speaking about Emacs, the amazing [nXML mode](http://www.thaiopensource.com/nxml-mode/) makes a case for editing YANG modules in the alternative XML-based _YIN_ syntax (see RFC 6020, [Section 11](http://tools.ietf.org/html/rfc6020#section-11)). This approach is described [here](https://gitlab.labs.nic.cz/labs/yang-tools/wikis/editing_yang).
+
+## Formatting YANG Modules ##
+
+pyang can be used to consistently format YANG modules.  Use:
+
+```
+$ pyang -f yang --yang-canonical --keep-comments foo.yang
+```
+
+to get a formatted YANG module.  Note that some lines in the resulting
+module may need additional manual tweaking to look good.  For example,
+pyang cannot currently break long paths into multiple lines.
+
+pyang can also be used as a linter, and to check the line length:
+
+```
+$ pyang --lint --max-line-length 69 foo.yang
+```
 
 # Example Data Model #
 

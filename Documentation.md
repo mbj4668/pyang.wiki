@@ -20,9 +20,9 @@ Tutorials
 Manual pages for pyang tools
 ============================
 
-* [pyang](http://www.yang-central.org/twiki/pub/Main/YangTools/pyang.1.html)
-* [yang2dsdl](http://www.yang-central.org/twiki/pub/Main/YangTools/yang2dsdl.1.html)
-* [json2xml](http://www.yang-central.org/twiki/pub/Main/YangTools/json2xml.1.html)
+* [pyang](https://github.com/mbj4668/pyang/blob/master/doc/pyang.1.md)
+* [yang2dsdl](https://github.com/mbj4668/pyang/blob/master/doc/yang2dsdl.1.md)
+* [json2xml](https://github.com/mbj4668/pyang/blob/master/doc/json2xml.1.md)
 
 Other resources
 ===============
